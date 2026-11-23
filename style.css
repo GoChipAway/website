@@ -36,7 +36,6 @@ header.top nav a:hover { color: var(--text); }
 .shot { margin: 0; }
 .demo { width: min(340px, 100%); margin: 0 auto; }
 .demo video { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 28px; background: #2f5d50; box-shadow: 0 20px 50px rgba(31, 42, 38, .2); }
-.demo figcaption { text-align: center; color: var(--muted); font-size: .92rem; margin-top: 10px; }
 
 .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; padding: 0 0 64px; }
 .gallery figure { margin: 0; }
