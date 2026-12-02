@@ -536,7 +536,7 @@
       ${incoming}
       <div class="set-row"><div class="t">${esc(CLOUD.houseName || "Your list")}<div class="sub">${shared() ? `Shared by ${CLOUD.members.length} people` : "Just you so far"}</div></div></div>
       ${people}${pending}
-      ${CLOUD.lastInvite ? `<div class="pad invite-note"><p class="small">ChipAway doesn't email invites. Send ${esc(CLOUD.lastInvite.email)} this yourself, by text or email:</p>
+      ${CLOUD.lastInvite ? `<div class="pad invite-note"><p class="small">Tell them to sign in to ChipAway with ${esc(CLOUD.lastInvite.email)}. They'll be asked to join when they do. Here's a message you can send them:</p>
         <textarea readonly rows="5">${esc(CLOUD.lastInvite.text)}</textarea>
         <div class="row-btns">${navigator.share ? `<button class="btn primary" id="inviteShare">Share…</button>` : ""}<button class="btn${navigator.share ? "" : " primary"}" id="inviteCopy">Copy</button>
           <a class="btn" href="mailto:${encodeURIComponent(CLOUD.lastInvite.email)}?subject=${encodeURIComponent("Join my ChipAway list")}&body=${encodeURIComponent(CLOUD.lastInvite.text)}">Email it</a>
